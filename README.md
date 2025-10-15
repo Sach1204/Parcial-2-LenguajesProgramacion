@@ -1,2 +1,2 @@
-# Parcial-2-LenguajesProgramacion
+# Parcial-2-Lenguajes-Programación
 Parcial Segundo Corte, Lenguajes de Programación
